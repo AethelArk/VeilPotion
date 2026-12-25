@@ -1,0 +1,6 @@
+﻿name: VeilPotion
+version: 1.0.0
+main: ru.aethel.veilpotion.VeilPotion
+api-version: '1.21'
+author: Aethel_Ark
+description: Анонимность под зельем невидимости с сохранением логов CoreProtect
